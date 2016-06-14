@@ -4,7 +4,7 @@
 - 作業フォルダーを作成する :
   - Git Shell を起動する
   - git clone https://git01.codeplex.com/sakapongit1 SakaponGit1
-(初回はユーザー名とパスワードを対話形式で入力)
+  - (初回はユーザー名とパスワードを対話形式で入力)
 
 ### ファイルの更新
 - ファイルを作業フォルダーにコピーする
