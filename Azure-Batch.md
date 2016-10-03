@@ -1,5 +1,7 @@
 Azure Batch の検証はいったん頓挫した。
 
+[BatchTaskConsole](https://github.com/sakapon/Samples-2016/tree/master/AzureBatchSample/BatchTaskConsole)
+
 ### 作成手順
 - ストレージ
 - Batch アカウント
@@ -11,7 +13,7 @@ Azure Batch の検証はいったん頓挫した。
 - ジョブ
 - タスク
   - アプリケーションを設定
-  - コマンド: cmd /c BatchTaskConsole.exe
+  - コマンド: `cmd /c BatchTaskConsole.exe`
 
 ### 参照
 - [Azure Portal を使用して Azure Batch アカウントを作成する](https://azure.microsoft.com/ja-jp/documentation/articles/batch-account-create-portal/)
