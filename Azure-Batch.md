@@ -18,3 +18,4 @@ Azure Batch の検証はいったん頓挫した。
 ### 参照
 - [Azure Portal を使用して Azure Batch アカウントを作成する](https://azure.microsoft.com/ja-jp/documentation/articles/batch-account-create-portal/)
 - [.NET 向け Azure Batch ライブラリの概要](https://azure.microsoft.com/ja-jp/documentation/articles/batch-dotnet-get-started/)
+  - このチュートリアルの通りに実施するしかない？
