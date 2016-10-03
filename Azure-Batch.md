@@ -1,6 +1,7 @@
 Azure Batch の検証はいったん頓挫した。
 
-[BatchTaskConsole](https://github.com/sakapon/Samples-2016/tree/master/AzureBatchSample/BatchTaskConsole)
+### サンプル
+- [BatchTaskConsole](https://github.com/sakapon/Samples-2016/tree/master/AzureBatchSample/BatchTaskConsole)
 
 ### 作成手順
 - ストレージ
