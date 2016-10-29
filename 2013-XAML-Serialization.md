@@ -15,3 +15,6 @@
 - プロパティが Type 型の場合
 - x:Name 属性によりコード ビハインドからアクセスできるか？
 - Resource の利用
+- クラスには ContentPropertyAttribute 属性を、プロパティには DefaultValueAttribute 属性を付加することが望ましい。
+- string 型のプロパティの既定値は空文字列とすることが望ましい。
+  - string 型のプロパティをコンテンツに指定した場合、null と空文字列をシリアル化した結果が同じになる可能性がある。
