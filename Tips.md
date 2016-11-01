@@ -24,3 +24,7 @@ Visual Studio 2015 で使用される MSBuild
 - x64 3GB
 - 両方 6GB
 - リカバリ 8GB
+
+### Lync
+- [取引先などの外部ユーザーを Lync オンライン会議に招待する](http://community.office365.com/ja-jp/b/office_365_buzz/archive/2013/10/26/inviting-external-users-to-lync-meeting-2003.aspx)
+- [Lync 2013 で社外のLync会議に参加したい](http://snow-white.cocolog-nifty.com/first/2013/06/lync-2013-lync-.html)
