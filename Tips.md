@@ -1,3 +1,5 @@
+[たまに利用する .NET Tips 集](https://sakapon.wordpress.com/2011/05/23/tips/)
+
 ### OS の文字コード
 
 ```
