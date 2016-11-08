@@ -19,6 +19,13 @@ Visual Studio 2015 で使用される MSBuild
 "C:\Program Files (x86)\MSBuild\14.0\Bin\MSBuild.exe"
 ```
 
+### デバッガーのブレーク抑止
+実際の動作に差はなさそう。
+
+- `[DebuggerHidden]`: デバッガーが無視
+- `[DebuggerNonUserCode]`: ユーザーのコードではない
+- `[DebuggerStepThrough]`: ステップインを抑止
+
 ### Windows 10 インストーラー
 - x86 3GB
 - x64 3GB
