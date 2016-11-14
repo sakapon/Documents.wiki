@@ -16,8 +16,8 @@ Viewport3D.Camera プロパティに指定します。
 PerspectiveCamera を使うと、遠近感が出ます。
 
 **照明**  
-AmbientLight を使うと、影がなく、一様にオブジェクトが表示されます。
 通常のオブジェクトと同様に、Viewport3D.Children プロパティにモデルとして追加します。
+AmbientLight を使うと、影がなく、一様にオブジェクトが表示されます。
 
 **オブジェクト**  
 主に ModelVisual3D として定義し、Viewport3D.Children プロパティに追加します。
