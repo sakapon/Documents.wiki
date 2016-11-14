@@ -14,15 +14,17 @@ WPF の 3D グラフィックスの機能を使って、3D オブジェクトを
 **カメラ**  
 Viewport3D.Camera プロパティに指定します。
 PerspectiveCamera を使うと、遠近感が出ます。
+既定では、`LookDirection="0,0,-1" UpDirection="0,1,0"` となっており、
+つまり z 軸の逆方向を向いており、y 軸の正方向が上になっています。
 
 **照明**  
 通常のオブジェクトと同様に、Viewport3D.Children プロパティにモデルとして追加します。
-AmbientLight を使うと、影がなく、一様にオブジェクトが表示されます。
+AmbientLight を使うと、影がなく、一様な明るさでオブジェクトが表示されます。
 
 **オブジェクト**  
 主に ModelVisual3D として定義し、Viewport3D.Children プロパティに追加します。
 
-以下では、ModelVisual3D の設定について書いていきます。
+以下では、ModelVisual3D の設定について書いていきます。  
 GeometryModel3D でオブジェクトを定義し、ModelVisual3D.Content プロパティにそれを指定します。
 複数のオブジェクトをグループ化するには、Model3DGroup を使います。
 GeometryModel3D には、マテリアルとジオメトリを指定します。
