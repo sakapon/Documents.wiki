@@ -3,7 +3,7 @@
 WPF の 3D グラフィックスの機能を使って、3D オブジェクトを表示してみます。
 ここでは、XAML でさいころのような立方体を描画することを目指します。
 
-図
+![Dice (XAML)](https://github.com/sakapon/Samples-2016/raw/master/Images/Wpf3DSample/DiceXamlWpf.png)
 
 先に XAML を示します。この後に簡単な説明が続きます。
 
