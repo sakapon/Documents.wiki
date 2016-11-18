@@ -12,7 +12,7 @@ wpf-3d-rotation
 
 ボタンとして、RepeatButton を配置します。  
 RepeatButton は、押したままにしておけば断続的に Click イベントが発生します。  
-また今回は、回転の状態を表すために、ModelVisual3D.Transform の中で MatrixTransform3D を使います。
+また今回は、回転の状態を表すために、ModelVisual3D.Transform の中で [MatrixTransform3D](https://msdn.microsoft.com/ja-jp/library/system.windows.media.media3d.matrixtransform3d.aspx) を使います。
 
 回転には、回転軸と回転角度が必要です。  
 - 回転軸は、ベクトルで表されます。  
