@@ -15,18 +15,18 @@ RepeatButton は、押したままにしておけば断続的に Click イベン
 また今回は、回転の状態を表すために、ModelVisual3D.Transform の中で MatrixTransform3D を使います。
 
 回転には、回転軸と回転角度が必要です。  
-回転軸は、ベクトルで表されます。  
-回転角度は、軸の方向に右ねじを押し込む場合を正とします。
+- 回転軸は、ベクトルで表されます。  
+- 回転角度は、回転軸の方向に右ねじを押し込む場合を正とします。
 
 6 つのボタンはそれぞれ、x, y, z 軸を回転軸とした正方向または負方向の回転を表します。  
 1 回の Click イベントにつき 5° ずつ回転させます。  
 なお、カメラは z 軸上の正の位置から原点方向を見下ろし、右側が x 軸の正、上側が y 軸の正を表しています。
 
-[Matrix3D.Rotate メソッド](https://msdn.microsoft.com/ja-jp/library/system.windows.media.media3d.matrix3d.rotate.aspx)を使います。  
-引数には、回転軸と回転角度を表す Quaternion (四元数) を指定します。  
+Click イベントハンドラーの中で、[Matrix3D.Rotate メソッド](https://msdn.microsoft.com/ja-jp/library/system.windows.media.media3d.matrix3d.rotate.aspx)を呼び出すことでオブジェクトを回転させます。  
+引数には、回転軸と回転角度を表す [Quaternion](https://msdn.microsoft.com/ja-jp/library/system.windows.media.media3d.quaternion.aspx) (四元数) を指定します。  
 このように、回転軸と回転角度がわかっている場合は、比較的簡単に実装ができます。
 
-最初の状態から x 軸の負の方向に 60° 回転させた状態  
+下図は、最初の状態から x 軸の負の方向に 60° 回転させたところです。  
 ![Dice Rotation](https://github.com/sakapon/Samples-2016/raw/master/Images/Wpf3DSample/DiceRotationWpf-x-60.png)
 
 全体のソースコードは [DiceRotationWpf (GitHub)](https://github.com/sakapon/Samples-2016/tree/master/Wpf3DSample/DiceRotationWpf) にあります。  
