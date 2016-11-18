@@ -11,7 +11,7 @@ RepeatButton を配置します。
 6種類の回転軸
 1回につき5°ずつ回転させます。
 
-Matrix3D.Rotate メソッドを使います。
+[Matrix3D.Rotate メソッド](https://msdn.microsoft.com/ja-jp/library/system.windows.media.media3d.matrix3d.rotate.aspx)を使います。
 引数には、回転軸と回転角度を表す Quaternion (四元数) を指定します。
 
 ![Dice Rotation](https://github.com/sakapon/Samples-2016/raw/master/Images/Wpf3DSample/DiceRotationWpf-Play.gif)
