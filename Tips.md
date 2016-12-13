@@ -20,11 +20,11 @@ Visual Studio 2015 で使用される MSBuild
 ```
 
 ### デバッガーのブレーク抑止
-実際の動作に差はなさそう。
+デバッガーのステップインの動作に差はなさそう。
 
-- `[DebuggerHidden]`: デバッガーが無視
-- `[DebuggerNonUserCode]`: ユーザーのコードではない
-- `[DebuggerStepThrough]`: ステップインを抑止
+- `[DebuggerStepThrough]`: デバッガーのステップインを抑止。コード カバレッジは対象。
+- `[DebuggerHidden]`: デバッガーが無視。コード カバレッジも対象外。
+- `[DebuggerNonUserCode]`: ユーザーのコードではない。コード カバレッジ対象外。
 
 ### Windows 10 インストーラー
 - x86 3GB
