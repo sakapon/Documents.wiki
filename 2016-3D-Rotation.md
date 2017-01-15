@@ -1,0 +1,2 @@
+- 「四元数 → 2 点の座標」を考えても、行列の演算に帰着されます。
+- ソースコード: [corefx - System.Numerics.Vectors](https://github.com/dotnet/corefx/tree/master/src/System.Numerics.Vectors/src/System/Numerics)
