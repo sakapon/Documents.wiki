@@ -6,6 +6,13 @@
 chcp 65001
 ```
 
+### csc.exe
+DLL の参照
+
+```
+csc.exe ZipRelease.cs /reference:System.IO.Compression.FileSystem.dll
+```
+
 ### MSBuild
 .NET Framework の MSBuild
 
