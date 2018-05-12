@@ -1,5 +1,10 @@
 [たまに利用する .NET Tips 集](https://sakapon.wordpress.com/2011/05/23/tips/)
 
+### Visual Studio の置換で正規表現
+#### ArgumentNullException
+- 検索する文字列: `ArgumentNullException\("(\w+)"\)`
+- 置換後の文字列: `ArgumentNullException(nameof($1))`
+
 ### OS の文字コード
 
 ```
