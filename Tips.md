@@ -48,7 +48,7 @@ C:\ProgramData\Microsoft\Windows\Start Menu\Programs\StartUp
 
 特定のユーザーが対象:
 ```
-C:\Users\saka_\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup
+C:\Users\[User]\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup
 ```
 
 コマンドラインで作成する方法もあるらしい。
