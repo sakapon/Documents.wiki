@@ -38,6 +38,23 @@ Visual Studio 2015 で使用される MSBuild
 - `[DebuggerHidden]`: デバッガーが無視。コード カバレッジも対象外。
 - `[DebuggerNonUserCode]`: ユーザーのコードではない。コード カバレッジ対象外。
 
+### OS 起動時にアプリを実行
+スタートアップ フォルダーにアプリのショートカットを作成する。
+
+全てのユーザーが対象:
+```
+C:\ProgramData\Microsoft\Windows\Start Menu\Programs\StartUp
+```
+
+特定のユーザーが対象:
+```
+C:\Users\saka_\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup
+```
+
+コマンドラインで作成する方法もあるらしい。
+
+- https://www.kunal-chowdhury.com/2020/05/add-new-app-to-windows-10-startup.html
+
 ### Windows 10 インストーラー
 - x86 3GB
 - x64 3GB
