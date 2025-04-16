@@ -24,6 +24,8 @@ https://docs.python.org/ja/3/tutorial/datastructures.html
 - tuple: `("taro", 123)` (`()` は省略可能)
   - `tuple[str, int]`
 - list: `[123, 456]`
+  - 結合は `+`
+  - 同様に、`[-1] * n`
 - set: `{123, 456}`
 - dict: `{'taro': 111, 'jiro': 222}`
 
