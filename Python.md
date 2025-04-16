@@ -18,6 +18,12 @@ s.sort(key=lambda x: (int(x), -len(x)))
 for x in s: print(x)
 ```
 
+その他
+
+```python
+h, w = map(int, input().split())
+```
+
 5. データ構造
 https://docs.python.org/ja/3/tutorial/datastructures.html
 
