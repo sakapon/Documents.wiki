@@ -22,6 +22,9 @@ for x in s: print(x)
 
 ```python
 h, w = map(int, input().split())
+
+start_time = time.perf_counter()
+print(time.perf_counter() - start_time)
 ```
 
 5. データ構造
