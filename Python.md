@@ -1,3 +1,23 @@
+## 入出力と parse
+
+https://atcoder.jp/contests/math-and-algorithm/tasks/math_and_algorithm_aa
+
+```python
+n = int(input())
+a = list(map(int, input().split()))
+a.sort()
+print(" ".join(map(str, a)))
+```
+
+https://atcoder.jp/contests/past202012-open/tasks/past202012_d
+
+```python
+n = int(input())
+s = [input() for _ in range(n)]
+s.sort(key=lambda x: (int(x), -len(x)))
+for x in s: print(x)
+```
+
 5. データ構造
 https://docs.python.org/ja/3/tutorial/datastructures.html
 
