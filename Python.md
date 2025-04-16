@@ -7,6 +7,9 @@ https://docs.python.org/ja/3/tutorial/datastructures.html
 - set: `{123, 456}`
 - dict: `{'taro': 111, 'jiro': 222}`
 
+ループ
+- 降順: `for i in range(n - 1, -1, -1):`
+
 メソッド
 - 静的メソッド
   - `@staticmethod` を付ける
