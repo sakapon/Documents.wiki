@@ -21,11 +21,14 @@ for x in s: print(x)
 5. データ構造
 https://docs.python.org/ja/3/tutorial/datastructures.html
 
+- str
+  - スライス: `form[3:-1]`
 - tuple: `("taro", 123)` (`()` は省略可能)
   - `tuple[str, int]`
 - list: `[123, 456]`
-  - 結合は `+`
+  - 結合: `+`
   - 同様に、`[-1] * n`
+  - スライス: `form[3:-1]`
 - set: `{123, 456}`
 - dict: `{'taro': 111, 'jiro': 222}`
 
