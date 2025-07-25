@@ -49,3 +49,6 @@ https://docs.python.org/ja/3/tutorial/datastructures.html
   - `@staticmethod` を付ける
 - インスタンス メソッド
   - 第1引数を `self` とする
+
+引数に渡すためにアンパック
+- `np.atan2(*reversed(v))`
