@@ -52,3 +52,8 @@ https://docs.python.org/ja/3/tutorial/datastructures.html
 
 引数に渡すためにアンパック
 - `np.atan2(*reversed(v))`
+
+コレクション操作
+- 条件を満たすものの個数
+  - `sum(index == 1 for index in indexes)`
+  - https://note.nkmk.me/python-collections-counter/
