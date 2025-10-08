@@ -25,6 +25,9 @@ h, w = map(int, input().split())
 
 start_time = time.perf_counter()
 print(time.perf_counter() - start_time)
+
+start_time = time.time()
+print(f"処理時間: {time.time() - start_time} 秒")
 ```
 
 5. データ構造
